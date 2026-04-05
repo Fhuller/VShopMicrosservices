@@ -1,0 +1,151 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fhull\\source\\repos\\VShopMicroservices\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{66A78D25-09A1-46C8-8AE6-34713AEE13F5}|VShop.ProductApi\\VShop.ProductApi.csproj|c:\\users\\fhull\\source\\repos\\vshopmicroservices\\vshop.productapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66A78D25-09A1-46C8-8AE6-34713AEE13F5}|VShop.ProductApi\\VShop.ProductApi.csproj|solutionrelative:vshop.productapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66A78D25-09A1-46C8-8AE6-34713AEE13F5}|VShop.ProductApi\\VShop.ProductApi.csproj|c:\\users\\fhull\\source\\repos\\vshopmicroservices\\vshop.productapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{66A78D25-09A1-46C8-8AE6-34713AEE13F5}|VShop.ProductApi\\VShop.ProductApi.csproj|solutionrelative:vshop.productapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66A78D25-09A1-46C8-8AE6-34713AEE13F5}|VShop.ProductApi\\VShop.ProductApi.csproj|c:\\users\\fhull\\source\\repos\\vshopmicroservices\\vshop.productapi\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66A78D25-09A1-46C8-8AE6-34713AEE13F5}|VShop.ProductApi\\VShop.ProductApi.csproj|solutionrelative:vshop.productapi\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66A78D25-09A1-46C8-8AE6-34713AEE13F5}|VShop.ProductApi\\VShop.ProductApi.csproj|c:\\users\\fhull\\source\\repos\\vshopmicroservices\\vshop.productapi\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66A78D25-09A1-46C8-8AE6-34713AEE13F5}|VShop.ProductApi\\VShop.ProductApi.csproj|solutionrelative:vshop.productapi\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66A78D25-09A1-46C8-8AE6-34713AEE13F5}|VShop.ProductApi\\VShop.ProductApi.csproj|c:\\users\\fhull\\source\\repos\\vshopmicroservices\\vshop.productapi\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66A78D25-09A1-46C8-8AE6-34713AEE13F5}|VShop.ProductApi\\VShop.ProductApi.csproj|solutionrelative:vshop.productapi\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 210,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:323948898:0:{81164725-9a96-4ece-a4cb-440d8fd285e5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{65ddf8c3-8f89-4077-a6c6-dbb8853aab13}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{65ddf8c3-8f89-4077-a6c6-dbb8853aab13}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{65ddf8c3-8f89-4077-a6c6-dbb8853aab13}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{65ddf8c3-8f89-4077-a6c6-dbb8853aab13}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{65ddf8c3-8f89-4077-a6c6-dbb8853aab13}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fhull\\source\\repos\\VShopMicroservices\\VShop.ProductApi\\Program.cs",
+              "RelativeDocumentMoniker": "VShop.ProductApi\\Program.cs",
+              "ToolTip": "C:\\Users\\fhull\\source\\repos\\VShopMicroservices\\VShop.ProductApi\\Program.cs",
+              "RelativeToolTip": "VShop.ProductApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T21:36:54.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\fhull\\source\\repos\\VShopMicroservices\\VShop.ProductApi\\appsettings.json",
+              "RelativeDocumentMoniker": "VShop.ProductApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\fhull\\source\\repos\\VShopMicroservices\\VShop.ProductApi\\appsettings.json",
+              "RelativeToolTip": "VShop.ProductApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-05T21:35:31.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\fhull\\source\\repos\\VShopMicroservices\\VShop.ProductApi\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "VShop.ProductApi\\Context\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\fhull\\source\\repos\\VShopMicroservices\\VShop.ProductApi\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "VShop.ProductApi\\Context\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T21:34:17.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\fhull\\source\\repos\\VShopMicroservices\\VShop.ProductApi\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "VShop.ProductApi\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\fhull\\source\\repos\\VShopMicroservices\\VShop.ProductApi\\Models\\Category.cs",
+              "RelativeToolTip": "VShop.ProductApi\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T21:32:14.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\fhull\\source\\repos\\VShopMicroservices\\VShop.ProductApi\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "VShop.ProductApi\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\fhull\\source\\repos\\VShopMicroservices\\VShop.ProductApi\\Models\\Product.cs",
+              "RelativeToolTip": "VShop.ProductApi\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T21:29:25.24Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 164,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{809f6ff3-8092-454a-8003-6d4091f9b5bb}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:254354193:0:{71f361cc-493f-47c0-923f-f2570b6f8618}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
